@@ -1,13 +1,13 @@
 [audio]
 enable_overdrive = true
 enable_sounds = true
-sound_volume = 0.99999997764825821
+sound_volume = 0.9999999776482582
 
 [bar]
 order = [ "default", "tray" ]
 
     [bar.default]
-    background_opacity = 0.79999998211860657
+    background_opacity = 0.7999999821186066
     center = [ "group:g3" ]
     end = [ "clipboard", "group:g2", "group:g1", "notifications" ]
     font_weight = 400
@@ -108,11 +108,11 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
-background_opacity = 0.74999998323619366
+background_opacity = 0.7499999832361937
 cross_axis_padding = 4
 enabled = true
 item_spacing = 8
-magnification_scale = 1.7500000111758709
+magnification_scale = 1.750000011175871
 pinned = [
     "kitty",
     "org.gnome.Nautilus",
@@ -161,7 +161,7 @@ sunrise = "08:00"
 sunset = "20:00"
 
 [lockscreen]
-blur_intensity = 0.32999999262392521
+blur_intensity = 0.3299999926239252
 fingerprint = false
 wallpaper = "/home/strixrox/nc_data/Photos/camellyaaa.jpeg"
 
@@ -195,7 +195,7 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.45000000000000001
+        background_opacity = 0.45
         background_radius = 12.0
         center_password_text = false
         input_opacity = 1.0
@@ -250,7 +250,7 @@ widget_order = [
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
         background = false
-        background_opacity = 0.27000000000000002
+        background_opacity = 0.27
         background_radius = 18.0
         center_text = false
         format = "{:%I:%M}"
@@ -360,7 +360,7 @@ enabled = [ "tadomika_ari/w-engine", "rylos/tailnet", "strixrox/doh-observer", "
     name = "myplugins"
 
 [shell]
-avatar_path = "/home/strixrox/nc_data/Photos/changli_8.jpg"
+avatar_path = "/home/strixrox/nc_data/Photos/pixiewall-mkujkw-5120x2880.jpg"
 font_family = "Space Grotesk"
 polkit_agent = true
 screen_time_enabled = true
@@ -434,13 +434,13 @@ directory = "/home/strixrox/nc_data/Photos"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/strixrox/nc_data/Photos/pixiewall-gcrzo0-3840x2160.jpg"
+    path = "/home/strixrox/nc_data/Photos/pixiewall-hko4am-5000x2813.jpg"
 
     [wallpaper.last]
-    path = "/home/strixrox/nc_data/Photos/pixiewall-gcrzo0-3840x2160.jpg"
+    path = "/home/strixrox/nc_data/Photos/pixiewall-hko4am-5000x2813.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/strixrox/nc_data/Photos/pixiewall-gcrzo0-3840x2160.jpg"
+    path = "/home/strixrox/nc_data/Photos/pixiewall-hko4am-5000x2813.jpg"
 
 [widget.audio_visualizer]
 color_2 = "secondary"
