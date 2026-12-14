@@ -24,3 +24,7 @@ vim.opt.listchars = {
 vim.opt.clipboard = "unnamedplus"
 vim.bo.undofile = true
 
+vim.opt.foldenable = true
+vim.opt.foldlevel = 99
+vim.opt.foldlevelstart = 99
+vim.opt.foldcolumn = "1"
