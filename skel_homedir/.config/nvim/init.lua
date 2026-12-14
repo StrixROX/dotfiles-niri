@@ -28,3 +28,8 @@ vim.opt.foldenable = true
 vim.opt.foldlevel = 99
 vim.opt.foldlevelstart = 99
 vim.opt.foldcolumn = "1"
+
+vim.keymap.set('n', 'zr', require('ufo').openAllFolds)
+vim.keymap.set('n', 'zm', require('ufo').closeAllFolds)
+vim.keymap.set('n', 'zp', require('ufo').peekFoldedLinesUnderCursor)
+
