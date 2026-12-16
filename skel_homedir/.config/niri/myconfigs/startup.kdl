@@ -1,8 +1,12 @@
 // spawn-sh-at-startup "sleep 3 && gtk-launch nextcloud"
 
+spawn-at-startup "pipewire"
+
+spawn-at-startup "syncthing"
+
 spawn-sh-at-startup "sleep 3 && gtk-launch org.keepassxc.KeePassXC.desktop"
 
-spawn-sh-at-startup "sleep 3 && gtk-launch proton.vpn.app.gtk"
+//spawn-sh-at-startup "sleep 3 && gtk-launch proton.vpn.app.gtk"
 
 spawn-sh-at-startup "sleep 3 && gtk-launch steam"
 

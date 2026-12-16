@@ -17,6 +17,10 @@ fi
 #
 
 export SSH_AUTH_SOCK=$XDG_RUNTIME_DIR/ssh-agent.socket
+if [ ! -S "$SSH_AUTH_SOCK" ]; then
+  rm -f "$SSH_AUTH_SOCK"
+  ssh-agent -a "$SSH_AUTH_SOCK" >/dev/null
+fi
 
 # Disables client side decorations
 export QT_WAYLAND_DISABLE_WINDOWDECORATION=1

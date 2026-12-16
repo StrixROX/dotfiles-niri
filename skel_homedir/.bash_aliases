@@ -19,6 +19,7 @@ alias la="ls -la --group-directories-first"
 alias editals="nvim ~/.bash_aliases"
 alias loadbash="source ~/.bashrc"
 alias explorer="nautilus . & disown"
+alias yz="yazi"
 
 alias ssh="kitty +kitten ssh"
 
