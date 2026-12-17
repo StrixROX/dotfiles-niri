@@ -1,13 +1,13 @@
 [audio]
 enable_overdrive = true
 enable_sounds = true
-sound_volume = 0.9999999776482582
+sound_volume = 0.99999997764825821
 
 [bar]
 order = [ "default", "tray" ]
 
     [bar.default]
-    background_opacity = 0.7999999821186066
+    background_opacity = 0.79999998211860657
     center = [ "group:g3" ]
     end = [ "clipboard", "group:g2", "group:g1", "notifications" ]
     font_weight = 400
@@ -59,7 +59,7 @@ order = [ "default", "tray" ]
     center = [ "widget_3", "bar_2", "widget_4", "tray" ]
     enabled = true
     end = []
-    margin_ends = 465
+    margin_ends = 480
     position = "left"
     reserve_space = false
     smart_auto_hide = true
@@ -108,11 +108,11 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
-background_opacity = 0.7499999832361937
+background_opacity = 0.74999998323619366
 cross_axis_padding = 4
 enabled = true
 item_spacing = 8
-magnification_scale = 1.750000011175871
+magnification_scale = 1.7500000111758709
 pinned = [
     "kitty",
     "org.gnome.Nautilus",
@@ -121,8 +121,7 @@ pinned = [
     "chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default",
     "chrome-eokcfennnemjedpjamkoppnhpbalennc-Default",
     "com.nousresearch.hermes",
-    "chromium",
-    "com.shellyorg.shelly"
+    "chromium"
 ]
 position = "right"
 reserve_space = false
@@ -136,23 +135,24 @@ session_unlocked = "~/.config/niri/myconfigs/noctalia/hooks/on_session_unlocked.
 shutting_down = "~/.config/niri/myconfigs/noctalia/hooks/on_shutdown.sh"
 
 [idle]
-behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
-pre_action_fade_seconds = 0
+behavior_order = [ "lock", "Sleep", "Hibernate" ]
+
+    [idle.behavior.Hibernate]
+    action = "command"
+    command = "sudo -n zzz -Z"
+    enabled = true
+    timeout = 900.0
+
+    [idle.behavior.Sleep]
+    action = "command"
+    command = "sudo -n zzz -z"
+    enabled = true
+    timeout = 600.0
 
     [idle.behavior.lock]
     action = "lock"
     enabled = true
     timeout = 600.0
-
-    [idle.behavior.lock-and-suspend]
-    action = "lock_and_suspend"
-    enabled = true
-    timeout = 900.0
-
-    [idle.behavior.screen-off]
-    action = "screen_off"
-    enabled = true
-    timeout = 660.0
 
 [location]
 auto_locate = true
@@ -161,9 +161,8 @@ sunrise = "08:00"
 sunset = "20:00"
 
 [lockscreen]
-blur_intensity = 0.3299999926239252
+blur_intensity = 0.32999999262392521
 fingerprint = false
-wallpaper = "/home/strixrox/nc_data/Photos/camellyaaa.jpeg"
 
 [lockscreen_widgets]
 enabled = true
@@ -195,7 +194,7 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.45
+        background_opacity = 0.45000000000000001
         background_radius = 12.0
         center_password_text = false
         input_opacity = 1.0
@@ -250,7 +249,7 @@ widget_order = [
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
         background = false
-        background_opacity = 0.27
+        background_opacity = 0.27000000000000002
         background_radius = 18.0
         center_text = false
         format = "{:%I:%M}"
@@ -342,7 +341,7 @@ grid_columns = 3
 w-engine-panel_placement = "attached"
 
 [plugins]
-enabled = [ "tadomika_ari/w-engine", "rylos/tailnet", "strixrox/doh-observer", "strixrox/rclone_mounts" ]
+enabled = [ "strixrox/rclone_mounts", "tadomika_ari/w-engine", "rylos/tailnet" ]
 
     [[plugins.source]]
     kind = "git"
@@ -360,7 +359,7 @@ enabled = [ "tadomika_ari/w-engine", "rylos/tailnet", "strixrox/doh-observer", "
     name = "myplugins"
 
 [shell]
-avatar_path = "/home/strixrox/nc_data/Photos/pixiewall-mkujkw-5120x2880.jpg"
+avatar_path = "/home/bob/Wallpapers/pixiewall-mkujkw-5120x2880.jpg"
 font_family = "Space Grotesk"
 polkit_agent = true
 screen_time_enabled = true
@@ -382,7 +381,8 @@ time_format = "{:%-I:%M %p}"
     directory = "/home/strixrox/screenshots"
 
     [[shell.session.actions]]
-    action = "lock"
+    action = "suspend"
+    command = "sudo -n zzz -z"
     countdown_seconds = 0.0
     enabled = true
     shortcut = "1"
@@ -397,13 +397,16 @@ time_format = "{:%-I:%M %p}"
 
     [[shell.session.actions]]
     action = "lock_and_suspend"
+    command = "sudo -n zzz -Z"
     countdown_seconds = 0.0
     enabled = true
+    label = "Hibernate"
     shortcut = "3"
     variant = "default"
 
     [[shell.session.actions]]
     action = "reboot"
+    command = "sudo -n reboot"
     countdown_seconds = 0.0
     enabled = true
     glyph = "reboot"
@@ -412,6 +415,7 @@ time_format = "{:%-I:%M %p}"
 
     [[shell.session.actions]]
     action = "shutdown"
+    command = "sudo -n poweroff"
     countdown_seconds = 0.0
     enabled = true
     glyph = "shutdown"
@@ -430,17 +434,17 @@ wallpaper_scheme = "vibrant"
     community_ids = [ "neovim", "zed", "fastfetch", "yazi" ]
 
 [wallpaper]
-directory = "/home/strixrox/nc_data/Photos"
+directory = "/home/bob/Wallpapers"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/strixrox/nc_data/Photos/pixiewall-hko4am-5000x2813.jpg"
+    path = "/home/bob/Wallpapers/pixiewall-hko4am-5000x2813.jpg"
 
     [wallpaper.last]
-    path = "/home/strixrox/nc_data/Photos/pixiewall-hko4am-5000x2813.jpg"
+    path = "/home/bob/Wallpapers/pixiewall-hko4am-5000x2813.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/strixrox/nc_data/Photos/pixiewall-hko4am-5000x2813.jpg"
+    path = "/home/bob/Wallpapers/pixiewall-hko4am-5000x2813.jpg"
 
 [widget.audio_visualizer]
 color_2 = "secondary"
