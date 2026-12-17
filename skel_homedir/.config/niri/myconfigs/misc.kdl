@@ -14,8 +14,16 @@ environment {
   XDG_CURRENT_DESKTOP "niri"
   EDITOR "nvim"
   QT_QPA_PLATFORM "wayland"
+
+  DISPLAY ":12"
 }
 
 debug {
-    render-drm-device "/dev/dri/renderD129" // the integrated GPU
+    render-drm-device "/dev/dri/renderD128" // the integrated GPU
 }
+
+xwayland-satellite {
+    off
+}
+
+spawn-at-startup "xwayland-satellite" ":12"
