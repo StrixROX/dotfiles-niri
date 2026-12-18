@@ -4,6 +4,21 @@ hotkey-overlay { skip-at-startup; }
 
 prefer-no-csd
 
+cursor {
+    // !! Important:
+    // Also update the symlink at ~/.local/share/icons/default
+    // to point to your cursor theme folder
+    //
+    // cd ~/.local/share/icons
+    // rm default
+    // ln -s <theme> default
+
+    //xcursor-theme "Adwaita"
+    xcursor-theme "Ninomae-Ina'nis"
+    //xcursor-theme "PopCat"
+    xcursor-size 48
+}
+
 gestures {
     // hot-corners { off; }
 }
@@ -11,11 +26,11 @@ gestures {
 screenshot-path "~/screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 environment {
-  XDG_CURRENT_DESKTOP "niri"
-  EDITOR "nvim"
-  QT_QPA_PLATFORM "wayland"
+    XDG_CURRENT_DESKTOP "niri"
+    EDITOR "nvim"
+    QT_QPA_PLATFORM "wayland"
 
-  DISPLAY ":12"
+    DISPLAY ":12"
 }
 
 debug {
