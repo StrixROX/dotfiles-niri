@@ -1,1 +1,3 @@
 spawn-at-startup "noctalia"
+
+spawn-at-startup "/usr/local/bin/notify-platform-profile"
