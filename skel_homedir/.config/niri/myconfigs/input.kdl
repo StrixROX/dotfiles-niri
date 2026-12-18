@@ -19,6 +19,8 @@ input {
 }
 
 cursor {
-    xcursor-theme "Adwaita"
-    xcursor-size 16
+    //xcursor-theme "Adwaita"
+    xcursor-theme "Ninomae-Ina'nis"
+    //xcursor-theme "PopCat"
+    xcursor-size 48
 }
