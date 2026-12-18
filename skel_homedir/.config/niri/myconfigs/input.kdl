@@ -17,3 +17,8 @@ input {
         accel-profile "flat"
     }
 }
+
+cursor {
+    xcursor-theme "Adwaita"
+    xcursor-size 16
+}
