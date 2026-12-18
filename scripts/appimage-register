@@ -66,8 +66,8 @@ if [ -n "$desktop_src" ]; then
   mkdir -p --  "$OUTPUT_DIR"
   # Escape & and delimiter | for safe sed replacement
   escaped_path="$(printf '%s' "$APPIMAGE_PATH" | sed -e 's/[&|]/\\&/g')"
-  sed -e "s|^Exec=.*|Exec=\"${escaped_path}\" %U|" \
-      "$desktop_src" > "$new_output_file"
+  sed -e "s|^Exec=AppRun|Exec=\"${escaped_path}\"|" \
+    "$desktop_src" > "$new_output_file"
 else
   if [ -z "$APP_NAME" ]; then
     printf 'Error: unable to detect app name and APP_NAME not set\n' >&2
