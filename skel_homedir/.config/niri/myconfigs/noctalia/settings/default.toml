@@ -56,10 +56,10 @@ order = [ "default", "tray" ]
         padding = 12.0
 
     [bar.tray]
-    center = [ "widget_3", "bar_2", "widget_4", "tray" ]
+    center = [ "widget_3", "widget", "bar_2", "widget_4", "tray" ]
     enabled = true
     end = []
-    margin_ends = 480
+    margin_ends = 465
     position = "left"
     reserve_space = false
     smart_auto_hide = true
@@ -113,16 +113,7 @@ cross_axis_padding = 4
 enabled = true
 item_spacing = 8
 magnification_scale = 1.7500000111758709
-pinned = [
-    "kitty",
-    "org.gnome.Nautilus",
-    "mullvad-browser",
-    "steam",
-    "chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default",
-    "chrome-eokcfennnemjedpjamkoppnhpbalennc-Default",
-    "com.nousresearch.hermes",
-    "chromium"
-]
+pinned = [ "kitty", "org.gnome.Nautilus", "mullvad-browser", "steam" ]
 position = "right"
 reserve_space = false
 show_instance_count = false
@@ -330,6 +321,9 @@ directory = "~/videos/recordings"
 [plugin_settings."rylos/tailnet"]
 panel_placement = "floating"
 
+[plugin_settings."strixrox/platform-profile-observer"]
+poll_interval_ms = 500
+
 [plugin_settings."strixrox/rclone_mounts"]
 default_cache_max_size_gib = 20
 default_cache_mode = "full"
@@ -341,7 +335,7 @@ grid_columns = 3
 w-engine-panel_placement = "attached"
 
 [plugins]
-enabled = [ "strixrox/rclone_mounts", "tadomika_ari/w-engine", "rylos/tailnet" ]
+enabled = [ "strixrox/rclone_mounts", "tadomika_ari/w-engine", "rylos/tailnet", "strixrox/platform-profile-observer" ]
 
     [[plugins.source]]
     kind = "git"
@@ -508,6 +502,9 @@ show_label = false
 
 [widget.w-engine-widget]
 type = "tadomika_ari/w-engine:w-engine-widget"
+
+[widget.widget]
+type = "strixrox/platform-profile-observer:widget"
 
 [widget.widget_3]
 type = "strixrox/doh-observer:widget"
