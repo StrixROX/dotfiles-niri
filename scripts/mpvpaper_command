@@ -1,0 +1,1 @@
+prime-run mpvpaper -p -o --no-audio --loop-file=inf --hwdec=auto --vf=fps=30:round=near * video.mp4

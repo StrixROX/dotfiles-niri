@@ -46,7 +46,7 @@ window-rule {
 window-rule {
     match app-id="^microsoft-edge$"
     match app-id="^Mullvad Browser$"
-    match app-id="^chromium$"
+    match app-id="^chromium-browser$"
 
     open-maximized true
 
