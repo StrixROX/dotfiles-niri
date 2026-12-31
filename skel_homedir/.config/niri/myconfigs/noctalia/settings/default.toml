@@ -113,7 +113,7 @@ cross_axis_padding = 4
 enabled = true
 item_spacing = 8
 magnification_scale = 1.7500000111758709
-pinned = [ "kitty", "org.gnome.Nautilus", "mullvad-browser", "steam" ]
+pinned = [ "kitty", "org.gnome.Nautilus", "mullvad-browser", "steam", "ungoogled-chromium" ]
 position = "right"
 reserve_space = false
 show_instance_count = false
@@ -131,18 +131,18 @@ behavior_order = [ "lock", "Sleep", "Hibernate" ]
     [idle.behavior.Hibernate]
     action = "command"
     command = "sudo -n zzz -Z"
-    enabled = true
+    enabled = false
     timeout = 900.0
 
     [idle.behavior.Sleep]
     action = "command"
     command = "sudo -n zzz -z"
-    enabled = true
-    timeout = 600.0
+    enabled = false
+    timeout = 660.0
 
     [idle.behavior.lock]
     action = "lock"
-    enabled = true
+    enabled = false
     timeout = 600.0
 
 [location]
@@ -428,17 +428,20 @@ wallpaper_scheme = "vibrant"
     community_ids = [ "neovim", "zed", "fastfetch", "yazi" ]
 
 [wallpaper]
-directory = "/home/bob/Wallpapers"
+directory = "/home/bob/Wallpapers/wallpaper_slideshow"
 transition_on_startup = true
 
+    [wallpaper.automation]
+    enabled = true
+
     [wallpaper.default]
-    path = "/home/bob/Wallpapers/pixiewall-hko4am-5000x2813.jpg"
+    path = "/home/bob/Wallpapers/wallpaper_slideshow/furina.jpeg"
 
     [wallpaper.last]
-    path = "/home/bob/Wallpapers/pixiewall-hko4am-5000x2813.jpg"
+    path = "/home/bob/Wallpapers/wallpaper_slideshow/furina.jpeg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/bob/Wallpapers/pixiewall-hko4am-5000x2813.jpg"
+    path = "/home/bob/Wallpapers/wallpaper_slideshow/furina.jpeg"
 
 [widget.audio_visualizer]
 color_2 = "secondary"
